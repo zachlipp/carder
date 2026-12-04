@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Carder",
+  "version": "0.0.0",
+  "description": "Turn pages you read into Anki cards.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "carder@localhost",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["http://localhost:8765/*"],
+  "background": {
+    "scripts": ["background.js"],
+    "type": "module"
+  },
+  "sidebar_action": {
+    "default_title": "Carder",
+    "default_panel": "sidebar.html"
+  }
+}

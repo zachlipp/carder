@@ -1,0 +1,5 @@
+node_modules/
+dist/
+evals/out/
+evals/.venv/
+.web-ext-artifacts/
