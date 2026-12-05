@@ -34,7 +34,7 @@ module.exports = {
       name: "fan-in-cap",
       severity: "error",
       from: {},
-      to: { path: "^(src|cli)/", numberOfDependentsMoreThan: 5 },
+      module: { path: "^(src|cli)/", numberOfDependentsMoreThan: 5 },
     },
     {
       name: "no-orphans",
