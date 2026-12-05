@@ -1,0 +1,24 @@
+[project]
+name = "carder-evals"
+version = "0.0.0"
+requires-python = ">=3.12"
+dependencies = ["deepeval", "pytest"]
+
+[dependency-groups]
+dev = ["ruff"]
+
+[tool.uv]
+package = false
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "TID", "C90"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"unittest.mock".msg = "No mocks. Inject a real fake."
+"pytest_mock".msg = "No mocks. Inject a real fake."
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
