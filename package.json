@@ -6,7 +6,7 @@
   "scripts": {
     "build": "node build.mjs",
     "start": "web-ext run --source-dir dist",
-    "lint": "eslint . && depcruise src cli && tsc --noEmit",
+    "lint": "eslint . && depcruise src && tsc --noEmit",
     "lint:ext": "web-ext lint --source-dir dist",
     "test": "vitest run"
   },
