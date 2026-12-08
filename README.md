@@ -13,3 +13,10 @@ Carder is a Firefox extension that turns the page you are reading into Anki flas
 - Click the Carder toolbar button to open the sidebar.
 - Fill in Question and Answer, then click Add card.
 - Notes land in the configured deck (default `Default`) with note type `Carder`, tag `carder`, and a Source field linking back to the page.
+
+## AI suggestions
+
+- Get a Gemini API key at https://aistudio.google.com/apikey and paste it into Settings in the sidebar. You can also change the model and the maximum number of suggested cards (default 10).
+- Highlight text on a page, right-click and choose "Add to Carder", then click Generate to get cards about your selections. Or click Feeling lucky to get cards from the whole article.
+- Review the suggested cards, edit the question and answer as you like, then Accept (adds the note to Anki) or Discard.
+- The API key is stored unencrypted in `browser.storage.local`. Page text is sent to Google only when you click Generate or Feeling lucky.

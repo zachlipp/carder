@@ -10,3 +10,9 @@ export async function currentPage(): Promise<Page> {
   const [tab] = await browser.tabs.query({ active: true, currentWindow: true });
   return toPage(tab);
 }
+
+export async function activeTabId(): Promise<number> {
+  const [tab] = await browser.tabs.query({ active: true, currentWindow: true });
+  if (tab?.id === undefined) throw new Error("No active tab.");
+  return tab.id;
+}

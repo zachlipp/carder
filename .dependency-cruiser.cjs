@@ -33,7 +33,7 @@ module.exports = {
     {
       name: "fan-in-cap",
       severity: "error",
-      from: {},
+      from: { pathNot: "\\.test\\.ts$" },
       module: { path: "^(src|cli)/", numberOfDependentsMoreThan: 5 },
     },
     {

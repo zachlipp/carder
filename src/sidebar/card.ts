@@ -1,7 +1,12 @@
 import type { NewCard } from "../anki";
-import type { Page } from "./page";
 
-export type FormValues = { deck: string; question: string; answer: string; page: Page };
+export type { NewCard };
+
+export type CardSource = NewCard["source"];
+
+export type CardSink = { addNote(card: NewCard): Promise<number> };
+
+export type FormValues = { deck: string; question: string; answer: string; page: CardSource };
 
 export type CardResult = { ok: true; card: NewCard } | { ok: false; message: string };
 
